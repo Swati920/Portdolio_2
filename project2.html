@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI-Driven Greenhouse Climate Control | Swati Saraswati Dhir</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#projects">Projects</a></li>
+      <li><a href="index.html#resume">Resume Me</a></li>
+      <li><a href="index.html#contact">Contact Me</a></li>
+    </ul>
+  </nav>
+
+  <header class="project-header" style="text-align:center; padding:40px; background:#1C2940; color:#fff;">
+    <h1>AI-Driven Greenhouse Climate Control</h1>
+    <p>Automates temperature, humidity &amp; light regulation using ML and IoT for optimal crop growth.</p>
+    <a href="index.html#projects" class="btn">← Back to Projects</a>
+  </header>
+
+  <main style="padding:40px; background:#172333; color:#fff;">
+    <section class="project-gallery" style="display:flex; gap:20px; flex-wrap:wrap; justify-content:center;">
+      <img src="greenhouse-architecture.jpg" alt="Working Architecture" style="width:500px; border-radius:10px;" />
+      <img src="greenhouse-dashboard.jpg" alt="Control Dashboard" style="width:500px; border-radius:10px;" />
+      <img src="prj2_graph.jpg" alt="Comparison Graph" style="width:500px; border-radius:10px;" />
+
+    </section>
+
+    <section class="project-details" style="max-width:800px; margin:40px auto;">
+      <h2 style="text-align:center; color:#2DD0F9;">Project Overview</h2>
+      <p>
+        Developed during a 6th-semester seminar, this system uses DHT22 &amp; LDR sensors for real-time data; 
+        trains Linear Regression &amp; SVM models to predict optimal greenhouse temperature; and triggers 
+        actuators (fans, vents, heaters) via Raspberry Pi for automated climate control.
+      </p>
+
+      <h2 style="text-align:center; color:#2DD0F9;">Technologies Used</h2>
+      <ul style="display:flex; flex-wrap:wrap; gap:16px; list-style:none; justify-content:center;">
+        <li style="background:#242F42; padding:12px; border-radius:8px;">Python (Pandas, NumPy)</li>
+        <li style="background:#242F42; padding:12px; border-radius:8px;">scikit-learn (LR, SVM)</li>
+        <li style="background:#242F42; padding:12px; border-radius:8px;">IoT (DHT22, BH1750)</li>
+        <li style="background:#242F42; padding:12px; border-radius:8px;">Raspberry Pi/Arduino</li>
+        <li style="background:#242F42; padding:12px; border-radius:8px;">MATLAB (Computations)</li>
+        <li style="background:#242F42; padding:12px; border-radius:8px;">MS Excel &amp; Tabula</li>
+      </ul>
+
+      <h2 style="text-align:center; color:#2DD0F9;">Key Results</h2>
+      <ul>
+        <li>Achieved <strong>MAE ≤ 1.5°C</strong> and <strong>RMSE ≤ 2.0°C</strong> with SVM model.</li>
+        <li>Reduced energy use by automating heating/cooling cycles.</li>
+        <li>Improved crop uniformity via stable climate control.</li>
+      </ul>
+
+      <h2 style="text-align:center; color:#2DD0F9;">Impact</h2>
+      <p>
+        Enables smart agriculture by minimizing manual adjustments, lowering operational costs, 
+        and supporting sustainable greenhouse farming.
+      </p>
+    </section>
+  </main>
+
+  <footer style="text-align:center; padding:20px; background:#182345; color:#fff;">
+    <p>&copy; 2025 Swati Saraswati Dhir</p>
+  </footer>
+</body>
+</html>

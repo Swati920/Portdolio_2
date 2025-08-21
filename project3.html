@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Workforce Equality Analysis | Swati Saraswati Dhir</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#projects">Projects</a></li>
+      <li><a href="index.html#resume">Resume Me</a></li>
+      <li><a href="index.html#contact">Contact Me</a></li>
+    </ul>
+  </nav>
+
+  <header class="project-header" style="text-align:center; padding:40px; background:#1C2940; color:#fff;">
+    <h1>Workforce Equality Analysis</h1>
+    <p>Evaluated job-role equality scores across factories to identify discriminative practices.</p>
+    <a href="index.html#projects" class="btn">← Back to Projects</a>
+  </header>
+
+  <main style="padding:40px; background:#172333; color:#fff;">
+    <section class="project-gallery" style="display:flex; gap:20px; flex-wrap:wrap; justify-content:center; margin-bottom:40px;">
+      <img src="RolesClassified.jpg" alt="Number of Roles Classified" style="width:500px; border-radius:8px;" />
+      <img src="Job-role.jpg" alt="Distribution of Job-role" style="width:500px; border-radius:8px;" />
+    </section>
+
+    <section class="project-details" style="max-width:800px; margin:0 auto;">
+      <h2 style="text-align:center; color:#2DD0F9;">Project Overview</h2>
+      <p>
+        Using an Excel dataset of “Factory, Job Role, Equality Score,” I classified roles into “Fair,” 
+        “Unfair,” and “Highly Discriminative.” With Python and pandas, I cleaned and analyzed scores, 
+        then visualized results in bar and pie charts to highlight disparities by factory and role.
+      </p>
+
+      <h2 style="text-align:center; color:#2DD0F9;">Technologies Used</h2>
+      <ul style="display:flex; flex-wrap:wrap; gap:16px; list-style:none; justify-content:center; margin:16px 0;">
+        <li style="background:#242F42; padding:12px; border-radius:8px;">MS Excel</li>
+        <li style="background:#242F42; padding:12px; border-radius:8px;">Python (pandas)</li>
+        <li style="background:#242F42; padding:12px; border-radius:8px;">Matplotlib & Seaborn</li>
+        <li style="background:#242F42; padding:12px; border-radius:8px;">Jupyter Notebook</li>
+      </ul>
+
+      <h2 style="text-align:center; color:#2DD0F9;">Key Findings</h2>
+      <ul style="line-height:1.6; margin-left:20px;">
+        <li>“C-Level” and “VP” roles often scored ≤ –25: flagged as Highly Discriminative.</li>
+        <li>Engineers scored –8 to +4: mostly Fair, though some factories had unfair trends.</li>
+        <li>Operational Support and Machine Operators varied widely: identified for targeted review.</li>
+      </ul>
+
+      <h2 style="text-align:center; color:#2DD0F9;">Impact</h2>
+      <p>
+        This analysis equips HR teams with data-driven insights to prioritize equity interventions 
+        and redesign compensation and promotion frameworks for a fairer workplace.
+      </p>
+    </section>
+  </main>
+
+  <footer style="text-align:center; padding:20px; background:#182345; color:#fff;">
+    <p>&copy; 2025 Swati Saraswati Dhir</p>
+  </footer>
+</body>
+</html>

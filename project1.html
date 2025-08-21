@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Telecom Customer Churn Analysis | Swati Saraswati Dhir</title>
+  <!-- Google Fonts: Montserrat -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&display=swap" rel="stylesheet" />
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#projects">Projects</a></li>
+      <li><a href="index.html#resume">Resume Me</a></li>
+      <li><a href="index.html#contact">Contact Me</a></li>
+    </ul>
+  </nav>
+
+  <!-- Project Header -->
+  <header class="project-header" style="text-align:center; padding:40px 5%; background:#1C2940; color:#fff;">
+    <h1 style="font-size:2.5rem; font-weight:900;">Telecom Customer Churn Analysis</h1>
+    <p style="margin:16px 0; font-size:1.1rem;">
+      Predictive modeling to identify telecom customers at risk of churn, 
+      enabling proactive retention strategies.
+    </p>
+    <a href="index.html#projects" class="btn" style="margin-top:12px;">← Back to Projects</a>
+  </header>
+
+  <!-- Project Content -->
+  <main style="padding:40px 5%; background:#172333; color:#fff; font-family:'Montserrat',sans-serif;">
+    <!-- Gallery -->
+    <section class="project-gallery" style="display:flex; gap:20px; flex-wrap:wrap; justify-content:center; margin-bottom:40px;">
+      <img src="dashboard.jpg" alt="Dashboard View" style="width:500px; border-radius:8px; box-shadow:0 4px 12px rgba(0,0,0,0.5);" />
+      <img src="Data Prep Screenshot.jpg" alt="Data Prep Screenshot" style="width:500px; border-radius:8px; box-shadow:0 4px 12px rgba(0,0,0,0.5);" />
+    </section>
+
+    <!-- Overview -->
+    <section class="project-details" style="max-width:800px; margin:0 auto;">
+      <h2 style="font-size:2rem; font-weight:700; text-align:center; margin-bottom:16px; color:#2DD0F9;">Project Overview</h2>
+      <p>
+        During an internship at Parala Maharaja Engineering College, I analyzed telecom customer churn using Python (Pandas, NumPy, Seaborn), MS Excel & Tabula for data extraction, and MATLAB for advanced computations. The goal was to build predictive models (Logistic Regression, Random Forest, KNN, SVM) to identify customers likely to discontinue service. Key steps included:
+      </p>
+      <ul style="list-style:disc outside; margin-left:20px; line-height:1.6;">
+        <li>Extracted & cleaned data (TotalCharges imputed with mean).</li>
+        <li>Exploratory visualization (gender vs churn, partner vs churn, distribution of monthly charges).</li>
+        <li>Correlation & feature analysis with heatmaps and KDE plots.</li>
+        <li>Trained & compared multiple classifiers; evaluated via accuracy, precision, recall, F1-score, ROC curves.</li>
+      </ul>
+
+      <h2 style="font-size:2rem; font-weight:700; text-align:center; margin:32px 0 16px; color:#2DD0F9;">Technologies Used</h2>
+      <ul style="display:flex; flex-wrap:wrap; justify-content:center; gap:16px; list-style:none; margin:0; padding:0;">
+        <li style="background:#242F42; padding:12px 16px; border-radius:8px;">Python (Pandas, NumPy)</li>
+        <li style="background:#242F42; padding:12px 16px; border-radius:8px;">Seaborn & Matplotlib</li>
+        <li style="background:#242F42; padding:12px 16px; border-radius:8px;">Plotly Express</li>
+        <li style="background:#242F42; padding:12px 16px; border-radius:8px;">scikit-learn (ML models)</li>
+        <li style="background:#242F42; padding:12px 16px; border-radius:8px;">MS Excel & Tabula</li>
+        <li style="background:#242F42; padding:12px 16px; border-radius:8px;">MATLAB</li>
+      </ul>
+
+      <h2 style="font-size:2rem; font-weight:700; text-align:center; margin:32px 0 16px; color:#2DD0F9;">Key Results</h2>
+      <ul style="line-height:1.6; margin-left:20px;">
+        <li>Average age of customers: 47; imbalance addressed via preprocessing.</li>
+        <li>Tenure comparison: 112 months (female) vs 116 months (male).</li>
+        <li>Total revenue analyzed: ₹21,371,132; extra data charges: ₹48,320.</li>
+        <li>Best model achieved >80% accuracy with strong recall on churn class.</li>
+        <li>Dashboard built in Python & Plotly for real-time churn monitoring.</li>
+      </ul>
+
+      <h2 style="font-size:2rem; font-weight:700; text-align:center; margin:32px 0 16px; color:#2DD0F9;">Impact</h2>
+      <p>
+        This work empowers telecom providers to anticipate churn risk, enabling targeted retention campaigns, improved customer satisfaction, and reduced revenue loss.
+      </p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer style="text-align:center; padding:20px 5%; background:#182345; color:#fff;">
+    <p>&copy; 2024 Swati Saraswati Dhir | Cental Tool and Training Center (CTTC), BBSR</p>
+  </footer>
+</body>
+</html>
