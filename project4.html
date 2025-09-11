@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taylor Series Representation for Efficient Quantum
+Image Compression | Swati Saraswati Dhir</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#projects">Projects</a></li>
+      <li><a href="index.html#resume">Resume Me</a></li>
+      <li><a href="index.html#contact">Contact Me</a></li>
+    </ul>
+  </nav>
+
+  <header class="project-header" style="text-align:center; padding:40px; background:#1C2940; color:#fff;">
+    <h1>Taylor Series Representation for Efficient Quantum Image Compression</h1>
+    <p>Quantum image compression uses Taylor expansion to optimize parameters efficiently.</p>
+    <a href="index.html#projects" class="btn">← Back to Projects</a>
+  </header>
+
+  <main style="padding:40px; background:#172333; color:#fff;">
+    <section class="project-gallery" style="display:flex; gap:20px; flex-wrap:wrap; justify-content:center; margin-bottom:40px;">
+      <img src="pro4_man.png" alt="Man" style="width:500px; border-radius:8px;" />
+      <img src="pro4_tiger.png" alt="Tiger" style="width:500px; border-radius:8px;" />
+    </section>
+
+    <section class="project-details" style="max-width:800px; margin:0 auto;">
+      <h2 style="text-align:center; color:#2DD0F9;">Project Overview</h2>
+      <p>
+        A novel quantum image compression algorithm was developed based on the second-order Taylor series expansion, 
+        specifically designed for grayscale images. The approach represents image blocks using four key Taylor coefficients, 
+        which significantly reduce the data size required for storage. 
+        These coefficients are then encoded into qubit rotation angles using Qiskit’s RY gates, 
+        enabling compression that is independent of image resolution. The method combines classical Taylor expansion with quantum state measurement,
+        allowing for effective reconstruction of the original image with high fidelity.
+      </p>
+
+      <h2 style="text-align:center; color:#2DD0F9;">Technologies Used</h2>
+      <ul style="display:flex; flex-wrap:wrap; gap:16px; list-style:none; justify-content:center; margin:16px 0;">
+        <li style="background:#242F42; padding:12px; border-radius:8px;">Python (NumPy, Pillow, Matplotlib)</li>
+        <li style="background:#242F42; padding:12px; border-radius:8px;">IBM Qiskit quantum computing platform</li>
+        <li style="background:#242F42; padding:12px; border-radius:8px;">Quantum simulators (Aer)</li>
+      </ul>
+
+      <h2 style="text-align:center; color:#2DD0F9;">Key Findings</h2>
+      <ul style="line-height:1.6; margin-left:20px;">
+        <li>Achieved efficient compression with a fixed low number of qubits regardless of image resolution.</li>
+        <li>Compression showed high fidelity on images dominated by smooth gradients and low-frequency content.</li>
+        <li>Quantitative metrics (PSNR, SSIM) confirmed good perceptual and mathematical reconstruction quality.</li>
+        <li>Demonstrated a practical hybrid quantum-classical approach suitable for near-term quantum devices.</li>
+
+      </ul>
+
+      <h2 style="text-align:center; color:#2DD0F9;">Impact</h2>
+      <p>
+        A lightweight, fast quantum image compression method was developed for limited quantum hardware,
+         using second-order Taylor series expansion. It enables efficient compression by encoding image blocks into qubit rotations,
+          providing a scalable solution suitable for IoT and embedded systems. Future research could explore adaptive block sizing
+           and hybrid models.
+      </p>
+    </section>
+  </main>
+
+  <footer style="text-align:center; padding:20px; background:#182345; color:#fff;">
+    <p>&copy; 2025 Swati Saraswati Dhir</p>
+  </footer>
+</body>
+</html>
